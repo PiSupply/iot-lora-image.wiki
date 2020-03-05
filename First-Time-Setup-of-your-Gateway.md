@@ -1,1 +1,1 @@
-Coming Soon
+Please note, for first boot it may take up to an hour for all updates to complete before the system is ready. This is dependant however on internet connection with it usually taking under 10 minutes on an average connection.
