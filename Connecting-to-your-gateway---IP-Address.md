@@ -5,6 +5,7 @@ You may require to find the IP address of your gateway.
 As standard the gateway should be able to be accessed from a Desktop computer.
 
 For Windows navigating to [http://iotloragateway](http://iotloragateway) in your web browser should work.
+
 For Linux & Mac navigating to [http://iotloragateway.local](http://iotloragateway.local) in your web browser should work.
 
 # IP Method
