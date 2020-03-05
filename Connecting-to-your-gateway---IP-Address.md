@@ -27,7 +27,7 @@ Nebra Smart Gateways Known Mac Ranges begin with:
 
 You can see in this photo that we found our smart gateway on IP Address 192.168.0.183
 
-
+![](https://github.com/PiSupply/iot-lora-image/raw/master/Documentation%20Images/Fing.png)
 
 ## Router Method
 
